@@ -33,12 +33,3 @@ API docs: http://localhost:8000/docs
 - `POST /transactions/` — create transaction; auto-posts matching
   `ledger_entries` rows (income/expense/transfer all handled)
 - `GET /transactions/?account_id=...` — list transactions for an account
-
-## Not yet built (next steps)
-
-- Recurring transaction scheduler (call `process_recurring_transactions()`
-  from a cron/Celery job)
-- Shared group expense splitting (Strategy pattern: equal/percentage/exact)
-- Budget threshold alerts (Observer pattern)
-- Auth (JWT), multi-currency conversion at read time
-- Frontend (React + Recharts dashboard)
